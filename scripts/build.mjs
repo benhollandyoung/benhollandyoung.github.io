@@ -180,13 +180,20 @@ function homePage() {
 
 <section aria-labelledby="education-heading">
   <h2 id="education-heading">Education</h2>
-  <ul>
-    <li>${t(site.education.phd)}</li>
-    <li>${t(site.education.cdt)}</li>
-    <li>${t(site.education.mmath)}</li>
-  </ul>
+  <div class="edu-list">
+    ${site.education.entries.map((x) => `<div class="edu">
+      <div class="edu-head">
+        <h3>${t(x.degree)}</h3>
+        <span class="meta">${t(x.dates)}</span>
+      </div>
+      <p class="meta">${t(x.institution)}</p>
+      ${x.details ? `<p>${t(x.details)}</p>` : ""}
+    </div>`).join("")}
+  </div>
   <h3>Notable module grades</h3>
-  ${ul(site.education.grades)}
+  <dl class="grades">
+    ${site.education.grades.map(([m, g]) => `<dt>${t(m)}</dt><dd>${t(g)}</dd>`).join("")}
+  </dl>
 </section>`;
   return layout({
     root: "",

@@ -489,6 +489,53 @@ nav a[aria-current="page"] {
   font-size: 0.85rem;
 }
 
+/* Education */
+
+.edu {
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--rule);
+}
+
+.edu:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.edu-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+}
+
+.edu-head h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.edu p {
+  margin: 0.3rem 0 0;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.35rem 1.5rem;
+  margin: 0.75rem 0 0;
+}
+
+.grades dt {
+  margin: 0;
+}
+
+.grades dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Decorative backdrop: blurred time-series traces, fixed behind the page */
 
 body::before {
