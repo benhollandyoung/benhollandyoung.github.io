@@ -1,7 +1,7 @@
 {
   "intro": "My research develops statistical tools for analysing time series whose behaviour changes over time. The applied questions are often in finance and in the sciences, where regime changes, shocks and non-stationarity are the central difficulty.",
   "current": {
-    "title": "Spectral estimation for non-stationary time series",
+    "title": "Developing new estimation methods for non-stationary time series",
     "status": "PhD research in progress, University of Bath, SAMBa Centre for Doctoral Training. Supervisor: [Matthew Nunes](https://mattnunes.github.io/).",
     "summary": "I am currently investigating estimates of spectral quantities for non-stationary time series, i.e. time series whose structure changes with time. I will also implement useful packages for calculating these in Python.",
     "accessible": "",
