@@ -115,7 +115,7 @@ ${body.replaceAll("{{ROOT}}", root)}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p>&copy; ${year} ${esc(site.fullName)}. Built as a static site with no analytics or tracking.</p>
+    <p>&copy; ${year} ${esc(site.fullName)}</p>
   </div>
 </footer>
 </body>
@@ -367,7 +367,7 @@ function aboutPage() {
 function contactPage() {
   const body = `
 <h1>Contact</h1>
-<p class="lede">I am looking for quantitative research and machine learning internships. Email is the quickest way to reach me.</p>
+<p class="lede">I am looking for quantitative research and machine learning internships.</p>
 
 <section>
   <ul class="contact-list">
