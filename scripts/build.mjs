@@ -20,7 +20,6 @@ const site = await load("site.json");
 const about = await load("about.json");
 const research = await load("research.json");
 const projects = await load("projects.json");
-const tutoring = await load("tutoring.json");
 
 // The CV button, photo and social image appear only when their files exist.
 const cvAvailable = existsSync(path.join(ROOT, site.cv.file));
@@ -69,7 +68,6 @@ const navItems = [
   ["projects", "projects/index.html", "Projects"],
   ["research", "research.html", "Research"],
   ["about", "about.html", "About"],
-  ["tutoring", "tutoring.html", "Tutoring"],
   ["contact", "contact.html", "Contact"],
 ];
 
@@ -359,53 +357,6 @@ function aboutPage() {
   });
 }
 
-function tutoringPage() {
-  const levels = ul(tutoring.levels);
-  const body = `
-<h1>Tutoring</h1>
-<p class="lede">${t(tutoring.intro)}</p>
-
-<section aria-labelledby="levels-heading">
-  <h2 id="levels-heading">What I teach</h2>
-  ${levels}
-</section>
-
-<section aria-labelledby="terms-heading">
-  <h2 id="terms-heading">Format and rates</h2>
-  <dl class="skills">
-    <dt>Format</dt><dd>${t(tutoring.format)}</dd>
-    <dt>Rates</dt><dd>${ul(tutoring.rates)}</dd>
-  </dl>
-</section>
-
-<section aria-labelledby="dbs-heading">
-  <h2 id="dbs-heading">Safeguarding</h2>
-  <p>${t(tutoring.dbs)}</p>
-</section>
-
-<section aria-labelledby="references-heading">
-  <h2 id="references-heading">References</h2>
-  ${tutoring.references.map((r) => `<blockquote class="reference">
-    <p>${t(r.quote)}</p>
-    <footer>${t(r.attribution)}</footer>
-  </blockquote>`).join("\n  ")}
-</section>
-
-<section aria-labelledby="enquire-heading">
-  <h2 id="enquire-heading">Get in touch</h2>
-  <p>${t(tutoring.contactNote)}</p>
-  <p class="tutor-email"><a href="mailto:${esc(tutoring.email)}">${esc(tutoring.email)}</a></p>
-</section>`;
-  return layout({
-    root: "",
-    file: "tutoring.html",
-    title: `Tutoring | ${site.name}`,
-    description: "One-to-one mathematics tuition for IGCSE, GCSE, A-level, International A-level and TMUA preparation, by Ben Holland Young.",
-    current: "tutoring",
-    body,
-  });
-}
-
 function contactPage() {
   const body = `
 <h1>Contact</h1>
@@ -414,7 +365,6 @@ function contactPage() {
 <section>
   <ul class="contact-list">
     <li><span>Email</span> <a href="mailto:${esc(site.email)}">${esc(site.email)}</a></li>
-    <li><span>Tutoring</span> <a href="{{ROOT}}tutoring.html">Tutoring enquiries</a></li>
     ${contactItem("LinkedIn", site.linkedin, "linkedin.com/in/benhollandyoung")}
     ${contactItem("GitHub", site.github, "github.com/benhollandyoung")}
     ${contactItem("Google Scholar", site.scholar)}
@@ -440,7 +390,6 @@ const pages = [
   { file: "projects/index.html", html: projectsIndexPage() },
   { file: "research.html", html: researchPage() },
   { file: "about.html", html: aboutPage() },
-  { file: "tutoring.html", html: tutoringPage() },
   { file: "contact.html", html: contactPage() },
   ...projects.map((p) => ({ file: `projects/${p.slug}.html`, html: projectPage(p) })),
 ];

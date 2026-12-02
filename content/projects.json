@@ -77,6 +77,28 @@
     "status": "In progress"
   },
   {
+    "slug": "numerical-methods-cpp",
+    "title": "Numerical Methods in C++",
+    "context": "Personal project",
+    "status": "In progress",
+    "summary": "Numerical algorithms implemented from scratch in C++, starting with Newton–Raphson root finding. Bisection, integration, linear algebra and ODE solvers are planned.",
+    "approach": [
+      "Newton–Raphson root finding for nonlinear equations, stopping on a function-value tolerance, a derivative check and a maximum iteration count.",
+      "Functions are passed as std::function and lambdas, and each solver returns a result struct."
+    ],
+    "tools": [
+      "C++17",
+      "CMake",
+      "Git"
+    ],
+    "limitations": [],
+    "links": {
+      "code": "https://github.com/benhollandyoung/Numerics-CPP",
+      "report": null,
+      "demo": null
+    }
+  },
+  {
     "slug": "bowler-strategy-hmm",
     "title": "Hidden Markov Models of Bowler Strategy",
     "status": "Completed",

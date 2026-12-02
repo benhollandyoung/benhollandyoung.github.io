@@ -489,28 +489,6 @@ nav a[aria-current="page"] {
   font-size: 0.85rem;
 }
 
-/* Tutoring */
-
-.reference {
-  margin: 0 0 1.5rem;
-  padding-left: 1.1rem;
-  border-left: 2px solid var(--accent);
-}
-
-.reference p {
-  margin-bottom: 0.4rem;
-}
-
-.reference footer {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-.tutor-email {
-  font-size: 1.2rem;
-  margin-top: 0.5rem;
-}
-
 /* Decorative backdrop: blurred time-series traces, fixed behind the page */
 
 body::before {
