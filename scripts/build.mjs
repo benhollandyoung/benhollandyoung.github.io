@@ -367,7 +367,6 @@ function aboutPage() {
 function contactPage() {
   const body = `
 <h1>Contact</h1>
-<p class="lede">I am looking for quantitative research and machine learning internships.</p>
 
 <section>
   <ul class="contact-list">
@@ -384,7 +383,7 @@ function contactPage() {
     root: "",
     file: "contact.html",
     title: `Contact | ${site.name}`,
-    description: "Contact Ben Holland Young about quantitative research and machine learning internships.",
+    description: "Contact details for Ben Holland Young.",
     current: "contact",
     body,
   });
