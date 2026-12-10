@@ -129,6 +129,7 @@ function projectCard(p, base) {
   const meta = [p.context, p.period].filter(Boolean).map((v) => t(v));
   if (p.status) meta.push(`<span class="tag">${t(p.status)}</span>`);
   return `<article class="card">
+  ${p.icon ? `<img class="project-icon" src="{{ROOT}}${esc(p.icon)}" alt="" width="48" height="48">` : ""}
   <h3><a href="${base}${esc(p.slug)}.html">${t(p.title)}</a></h3>
   ${meta.length ? `<p class="meta">${meta.join(" &middot; ")}</p>` : ""}
   <p>${t(p.summary)}</p>
@@ -242,6 +243,7 @@ function projectPage(p) {
   const body = `
 <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Projects</a></nav>
 <article>
+  ${p.icon ? `<img class="project-icon" src="{{ROOT}}${esc(p.icon)}" alt="" width="48" height="48">` : ""}
   <h1>${t(p.title)}</h1>
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${t(v)}</dd>`).join("")}</dl>` : ""}
   <p class="lede">${t(p.summary)}</p>
