@@ -126,7 +126,7 @@ ${body.replaceAll("{{ROOT}}", root)}
 // ---------- components ----------
 
 function projectCard(p, base) {
-  const meta = [p.context, p.period].filter(Boolean).map((v) => t(v));
+  const meta = [p.tagline, p.context, p.period].filter(Boolean).map((v) => t(v));
   if (p.status) meta.push(`<span class="tag">${t(p.status)}</span>`);
   return `<article class="card">
   ${p.icon ? `<img class="project-icon" src="{{ROOT}}${esc(p.icon)}" alt="" width="48" height="48">` : ""}
@@ -234,6 +234,7 @@ function projectPage(p) {
     });
   const linksInner = [
     links.length ? `<ul>${links.join("")}</ul>` : "",
+    p.install ? `<p>Install from a checkout: <code>${esc(p.install)}</code></p>` : "",
     p.confidentialNote ? `<p class="meta">${t(p.confidentialNote)}</p>` : "",
   ].join("");
   const facts = [["Status", p.status], ["Period", p.period], ["Context", p.context]].filter(([, v]) => v);
@@ -245,8 +246,10 @@ function projectPage(p) {
 <article>
   ${p.icon ? `<img class="project-icon" src="{{ROOT}}${esc(p.icon)}" alt="" width="48" height="48">` : ""}
   <h1>${t(p.title)}</h1>
+  ${p.tagline ? `<p class="meta">${t(p.tagline)}</p>` : ""}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${t(v)}</dd>`).join("")}</dl>` : ""}
   <p class="lede">${t(p.summary)}</p>
+  ${p.screenshot ? `<figure class="project-screenshot"><img src="{{ROOT}}${esc(p.screenshot.file)}" alt="${esc(p.screenshot.alt)}" width="1988" height="1272" loading="lazy"></figure>` : ""}
   ${p.problem ? section("problem", "Problem", `<p>${t(p.problem)}</p>`) : ""}
   ${p.approach?.length ? section("approach", "Approach", ul(p.approach)) : ""}
   ${p.tools?.length ? section("tools", "Tools", `<p>${p.tools.map((x) => t(x)).join(", ")}</p>`) : ""}

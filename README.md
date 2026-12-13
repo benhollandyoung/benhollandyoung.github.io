@@ -73,6 +73,7 @@ Add an object to `content/projects.json`. Use a unique `slug`, which becomes the
 
 - Set `"featured": true` to show the project on the home page (the first three featured projects are shown).
 - Add the repository, report or demo URL to `links` when it is public. Leave it `null` until then.
+- Optional: `tagline` (a short line under the title), `install` (a command shown under Links), and `screenshot` (`{ "file": "assets/projects/…png", "alt": "…" }`, shown on the project page). Copy any screenshot into `assets/` rather than linking to it, as the site makes no external requests.
 - Delete an entry to remove its page. The build also fails on duplicate slugs.
 
 ## Adding research and publications

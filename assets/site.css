@@ -331,6 +331,18 @@ nav a[aria-current="page"] {
   margin-bottom: 0.75rem;
 }
 
+.project-screenshot {
+  margin: 1.5rem 0;
+}
+
+.project-screenshot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
 .tag {
   display: inline-block;
   font-size: 0.8rem;

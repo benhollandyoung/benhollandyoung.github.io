@@ -1,5 +1,41 @@
 [
   {
+    "slug": "buhcks",
+    "title": "buhcks",
+    "tagline": "pronounced books",
+    "icon": "assets/projects/buhcks.svg",
+    "screenshot": {
+      "file": "assets/projects/buhcks-screenshot.png",
+      "alt": "buhcks main screen: a search for P. G. Wodehouse with Standard Ebooks results listed in a table, and details of the highlighted book below."
+    },
+    "context": "Personal project",
+    "period": "2026",
+    "status": "Available on GitHub (v0.1.0)",
+    "summary": "Find free ebooks and send them to your Kindle.",
+    "problem": "Free, legally downloadable ebooks are spread across several sites, and getting them onto a Kindle running KOReader means finding each file and copying it across by hand.",
+    "approach": [
+      "Searches Standard Ebooks and Project Gutenberg, and downloads EPUBs from their free links.",
+      "Sends books to the Kindle over SSH, from a full-screen terminal interface or a command-line mode."
+    ],
+    "tools": [
+      "Python",
+      "Textual",
+      "uv"
+    ],
+    "results": [
+      "Installs as a single command, buhcks, with uv tool install."
+    ],
+    "limitations": [
+      "Needs a Kindle running KOReader, reached over Tailscale with KOReader's SSH server."
+    ],
+    "install": "uv tool install .",
+    "links": {
+      "code": "https://github.com/benhollandyoung/buhcks",
+      "report": null,
+      "demo": null
+    }
+  },
+  {
     "slug": "shelves",
     "title": "Shelves",
     "icon": "assets/projects/shelves.png",
