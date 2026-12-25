@@ -1,5 +1,34 @@
 [
   {
+    "slug": "nano-wavelets",
+    "title": "nano-wavelets",
+    "icon": "assets/projects/nano-wavelets.svg",
+    "context": "Personal project",
+    "period": "December 2026",
+    "status": "First version",
+    "summary": "Wavelet denoising and change-point segmentation of raw nanopore sequencing signals.",
+    "problem": "Nanopore sequencers read DNA as a noisy electrical current.",
+    "approach": [
+      "Loads a raw read and denoises it with a non-decimated Haar wavelet transform.",
+      "Splits the denoised signal into flat current levels using change-point detection (PELT)."
+    ],
+    "tools": [
+      "Python",
+      "Wavelets",
+      "Signal processing",
+      "Change-point detection",
+      "Genomics"
+    ],
+    "limitations": [
+      "So far it has been run on a single read, with a hand-tuned penalty and no ground truth to compare against."
+    ],
+    "links": {
+      "code": "https://github.com/benhollandyoung/nano-wavelets",
+      "report": null,
+      "demo": null
+    }
+  },
+  {
     "slug": "buhcks",
     "title": "buhcks",
     "tagline": "pronounced books",
