@@ -98,34 +98,6 @@
     }
   },
   {
-    "slug": "bowler-strategy-hmm",
-    "title": "Hidden Markov Models of Bowler Strategy",
-    "icon": "assets/projects/bowler-strategy-hmm.svg",
-    "status": "Completed",
-    "period": "June 2026, one-week project",
-    "context": "England and Wales Cricket Board",
-    "summary": "A hidden Markov model of bowler strategy and fatigue, used to classify play into phases of building and releasing pressure on the batter.",
-    "problem": "Bowler strategy and fatigue are not directly observed, but they shape the sequence of deliveries. The partner needed a way to infer these hidden states from the delivery sequence.",
-    "approach": [
-      "Formulated bowler strategy and fatigue as hidden states in a hidden Markov model.",
-      "Inferred the most likely state sequence with the Viterbi algorithm, implemented in Python."
-    ],
-    "tools": [
-      "Python"
-    ],
-    "results": [
-      "Classified play into phases of building and releasing pressure on the batter, approved by expert review."
-    ],
-    "limitations": [],
-    "links": {
-      "code": null,
-      "report": null,
-      "demo": null
-    },
-    "featured": true,
-    "confidentialNote": "Partner data, reports and detailed results are proprietary and are not published here."
-  },
-  {
     "slug": "plasmid-similarity-networks",
     "title": "Plasmid Similarity Networks",
     "icon": "assets/projects/plasmid-similarity-networks.svg",
